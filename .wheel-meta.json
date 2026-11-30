@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1033,
+  "structure": "umbrella",
+  "slug": "solicitorsaustralia-111",
+  "project": "law-firms-in-australia-glossary-9f847da1b1db5d53d79d7c275392b08",
+  "parent_t1_ref": "solicitorsaustralia-155",
+  "node_role": "feeder",
+  "money_target": "solicitorsaustralia.com.au",
+  "primary_kw": "law firms in australia glossary",
+  "intended_url": "https://aumedia.neocities.org/law-firms-in-australia-glossary-9f847da1b1db5d53d79d7c275392b08/",
+  "tier": "T2",
+  "writeback_nonce": "d2148daf4bd49e14",
+  "links": [
+    {
+      "target_url": "http://law-firms-in-australia-planning-guide-4103c8a9c7701d41c553f2b3c.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "Law Firms in Australia Planning Guide: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
